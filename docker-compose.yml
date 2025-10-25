@@ -1,0 +1,6 @@
+services:
+  usermicroservices:
+    image: ${DOCKER_REGISTRY-}usermicroservices
+    build:
+      context: .
+      dockerfile: UserMicroservices/Dockerfile
